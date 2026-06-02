@@ -359,13 +359,13 @@ Contributions are welcome! Please follow these steps:
 
 | # | Name | USN | Role |
 |---|------|-----|------|
-| 1 | **Kushal Raj U R** | 1AM22IS047 | Project Lead & Full-Stack Developer |
-| 2 | **Lakshmi Prasanna R** | 1AM22IS050 | Backend Developer |
+| 1 | **Lakshmi Prasanna R** | 1AM22IS050 | Project Lead & Full-Stack Developer |
+| 2 | **Kushal Raj U R** | 1AM22IS047 | Backend Developer |
 | 3 | **Madan C Gogiker** | 1AM22IS055 | AI/ML Engineer |
 | 4 | **HarshaVardhan K M** | 1AM22IS403 | Database Engineer & DevOps |
 
 > 🎓 **Department of Information Science & Engineering**
-> AMS College of Engineering, Bangalore
+> AMC College of Engineering, Bangalore
 
 ---
 
@@ -373,7 +373,7 @@ Contributions are welcome! Please follow these steps:
 
 Distributed under the MIT License. See `LICENSE` for more information.
 
-**Project Link:** https://github.com/Kushal2004-ur/cue-face-ai
+**Project Link:** https://github.com/lakshmiprasanna227/Forensic-Ai
 
 ---
 
